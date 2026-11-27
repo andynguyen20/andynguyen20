@@ -1,9 +1,5 @@
 # Andy Nguyen
 
-21-year-old programmer based in Toronto<br>
-
----
-
 ## Interests
 - Systems Software
 - Performance Engineering and Optimization

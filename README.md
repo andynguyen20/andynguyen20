@@ -14,6 +14,7 @@
 - Programming: Principles and Practice Using C++ — Bjarne Stroustrup (Reading)
 - The Rust Programming Language (Reading)
 - Operating Systems: Three Easy Pieces - Remzi and Andrea Arpaci-Dusseau (Reading)
+- Inside the Machine: An Illustrated Introduction to Microprocessors and Computer Architecture - Jon Stokes (Reading)
 
 ---
 

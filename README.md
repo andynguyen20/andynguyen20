@@ -11,7 +11,6 @@
 ---
 
 ## Currently Learning / Reading
-- Operating Systems: Three Easy Pieces - Remzi and Andrea Arpaci-Dusseau (Reading)
 - C++ Concurrency in Action - Anthony Williams
 
 ---

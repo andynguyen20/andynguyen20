@@ -11,8 +11,5 @@
 ---
 
 ## Currently Learning / Reading
-- C++ Concurrency in Action - Anthony Williams
-
----
-
->*"A moving man will meet his luck"*
+- C++ Concurrency in Action - Anthony Williams (Reading)
+- Low-Level Graphics Programming (Vulkan) (Learning)

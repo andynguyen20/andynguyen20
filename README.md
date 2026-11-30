@@ -3,8 +3,6 @@
 ## Interests
 - Systems Software
 - Performance Engineering and Optimization
-- C++
-- Rust
 - Computer Architecture and Microarchitecture
 - Operating Systems and Concurrency
 

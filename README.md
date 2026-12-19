@@ -7,4 +7,4 @@
 ---
 
 ## Currently Learning / Reading
-C++ Primer
+- C++ Primer
